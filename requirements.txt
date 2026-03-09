@@ -1,0 +1,14 @@
++++++++++++++++++++langchain
+langgraph
+openai
+python-dotenv
+sqlalchemy
+pandas
+reportlab
+fastapi
+uvicorn
+google-genai
+langchain-community
+pypdf
+requests
+python-docx

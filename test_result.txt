@@ -1,0 +1,27 @@
+API Response Format (Updated with PDF Text Extraction):
+
+The /ask endpoint now returns:
+
+{
+  "status": "success",
+  "message": "Question processed successfully. PDF generated.",
+  "pdf_path": "query_summary_20260308_114331.pdf",
+  "summary": "...AI summary OR extracted PDF text...",
+  "pdf_text": "...extracted text from PDF...",
+  "query_results_count": 1,
+  "error": null
+}
+
+New Fields:
+- summary: AI-generated summary (if available), otherwise extracted PDF text
+- pdf_text: Extracted text from the generated PDF (using pypdf)
+
+This allows the UI to:
+1. Display the text summary
+2. Allow PDF download
+
+Example summary value (extracted from PDF):
+"Query Analysis Report
+Generated: 2026-03-08 11:43:31
+Question Asked: What are the top 5 products by price?
+Query Results: Total Records: 1"
